@@ -1,0 +1,21 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+.welcome{
+    display: flex;
+    justify-content: center;
+    background:lightblue;
+    height: 100vh;
+}
+.content{
+    align-self: center;
+    background:orange;
+}
+.content h1{
+    font-size: 60px;
+}
+.content button{
+    font-size: 40px;
+}

@@ -1,0 +1,35 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.footer{
+    display: block;
+    justify-content: center;
+    background:lightblue;
+
+    border:2px solid green;
+    height: 100vh;
+}
+
+.location{
+    display: flex;
+    justify-content:flex-start;
+    align-self: end;
+    border:3px solid red;
+    height: 100%;
+
+}
+
+.location h3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.location span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
