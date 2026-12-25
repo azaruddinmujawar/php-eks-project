@@ -1,0 +1,11 @@
+.contact .contact-box .col-right{
+    background-color: #F8F8F8;
+}
+
+.contact .contact-box .col-right input[type=submit] {
+    background-color: #44CF6C;
+}
+
+.contact .contact-box .col-right{
+    background-color: white;
+}

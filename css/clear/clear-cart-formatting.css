@@ -1,0 +1,72 @@
+/* @import "/css/debug/border-debug.css"; */
+.cols-cntnr {
+background:none;
+border:none;
+}
+
+.cols-cntnr > cols{
+background:none;
+border:none;
+}
+
+
+.cart {
+background:none;
+border:none;
+}
+
+
+.cart  .c1{
+background:none;
+border:none;
+}
+
+.cart .c2{
+background:none;
+border:none;
+}
+
+.cart > .title {
+background:none;
+border:none;
+}
+
+.product.card{
+background:none;
+border:none;
+}
+
+.product.card .cols{
+background:none;
+border:none;
+}
+
+.product.card .c1 .img-div{
+background:none;
+border:none;
+}
+
+.product.card .addon-offer {
+background:none;
+border:none;
+}
+
+.order.card .price{
+background:none;
+border:none;
+}
+
+.order.card {
+background:none;
+border:none;
+}
+
+.order.card h4{
+background:none;
+border:none;
+}
+
+.order.card button{
+background:none;
+border:none;
+}

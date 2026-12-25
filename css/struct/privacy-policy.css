@@ -1,0 +1,58 @@
+@import "z-reset-defaults-to-ourDefaults.css";
+
+
+
+.privacy-policy{
+    min-height: 100vh;
+    margin: auto;
+    padding-top:50px; 
+    justify-content: center;
+    overflow: hidden;
+}
+
+.privacy-policy .title{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    height: 200px;
+    padding: 24px;
+    margin: 24px;
+  
+
+}
+
+.privacy-policy .background-img{
+    height: 150px;
+    width: 1400px;      
+}
+
+.privacy-policy .title h1{
+    position: absolute;
+    font-size: 56px;
+    z-index: 1;
+    overflow: hidden;
+}
+
+
+.privacy-policy .content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 1000px;
+    margin: auto;
+    padding: 16px;
+    row-gap: 16px; 
+    
+} 
+
+
+h1, h2{
+    text-align: center;
+
+ }
+
+
+ .privacy-policy .content p{
+     line-height: 1.6;
+ }

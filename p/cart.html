@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- our cart head -->
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart</title>
+  <link rel="stylesheet" href="../css/struct/cart-struct.css">
+  <!-- clear -->
+  <link rel="stylesheet" href="../css/clear/clear-cart-formatting.css">
+  <!-- formatting -->
+  <link rel="stylesheet" href="../css/formating/cart-formatting.css">
+  <!-- js -->
+
+  <script src="../js/cookies.js"></script>
+  <script src="../js/cart-icon.js"></script>
+  <script src="../js/cart.js"></script>
+  
+  <script src="../js/insertNavbar.js"></script>
+</head>
+
+
+<body>
+
+  <!-- our cart page -->
+  <!-- navbar palceholder -->
+  <section id="navbar" style="position: fixed; top: 0; width: 100%; z-index: 2;">
+    <?php require '../s/navbar.php'; ?>
+  </section>
+  <!--  -->
+  <div class="cart">
+    <div class="title">
+      <h1>Complete Your Order</h1>
+    </div>
+    <div class="cols-cntnr">
+      <div class="cols c1" id="product-container"></div>
+
+      <div class="cols c2">
+        <div class="order card">
+          <h1>Order Summary</h1>
+          <h4 class="sub-total">
+            <span>Sub Total</span>
+            <span id="total-sub" class="price">₹100</span>
+          </h4>
+
+          <h4 class="coupon">
+            <div>Coupon Code</div>
+            <input type="text">
+            <input type="submit">
+          </h4>
+
+          <h4 class="discount">
+            <span>Discount(20%)</span>
+            <span id="total-discount" class="price">₹20</span>
+          </h4>
+          <h4 class="gst">
+            <span>GST(18%)</span>
+            <span id="total-gst" class="price">₹18</span>
+          </h4>
+          <div id="total">
+            <h4 class="total">
+              <span>Total</span>
+              <span id="total-price" class="price">₹18</span>
+              <div style="display: flex; justify-content: center; margin-top: 20px;">
+                <input type="submit" class="btn" form="cout" value="Checkout Now">
+              </div>
+            </h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <form id="cout" method="post" action="checkout.php" style="display: none;">
+    total: <input name="total" value=''>
+
+  </form>
+
+
+
+
+</body>
+
+</html>

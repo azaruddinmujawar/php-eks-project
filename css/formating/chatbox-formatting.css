@@ -1,0 +1,33 @@
+.chatbox .chat-form input,
+.chatbox .chat-form textarea{
+    border: 2px solid black ;
+}
+
+.card{
+    transition: all .3s ease-out;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  }
+
+  .chatbox .chat-form {
+      
+      border: 2px solid silver;
+  }
+
+  .chatbox .title,
+  .chatbox #sub{
+      color: white;
+      cursor: pointer;
+      background-color: black;
+  }
+
+  .chatbox {
+      background-color: white;
+
+  }
+
+
+  .chat-btn{
+      background-color: black;
+  }
+

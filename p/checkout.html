@@ -1,0 +1,90 @@
+<?php require '../php/checkout_a.php' ;?>
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>info</title>
+  <link rel="stylesheet" href="../css/struct/checkout-struct.css">
+  <link rel="stylesheet" href="../css/clear/clear-checkout-formatting.css">
+  <link rel="stylesheet" href="../css/formating/checkout-formatting.css">
+  <!-- js -->
+  <script src="../js/cookies.js"></script>
+  <script src="../js/cart-icon.js"></script>
+  <script src="../js/cart.js"></script>
+
+  <!--  -->
+  <script>
+    var hash = '<?php echo $hash ?>';
+
+    function submitPayuForm() {
+      if (hash == '') {
+        return;
+      }
+      var payuForm = document.forms.payuForm;
+      payuForm.submit();
+    }
+  </script>
+
+  
+  <script src="../js/insertNavbar.js"></script>
+</head>
+
+<body onload="submitPayuForm()">
+
+  <!-- our cart page -->
+  <!-- navbar palceholder -->
+  <section id="navbar" style="position: fixed; top: 0; width: 100%; z-index: 2;"> 
+<?php require '../s/navbar.php'?>
+</section>
+  <!--  -->
+
+  <div class="checkout">
+    <div class="title">
+      <h1>Your Details</h1>
+    </div>
+    <div class="user-info card" style="min-width: 300px ;">
+
+      <?php if ($formError) { ?>
+        <span style="color:red">Please fill all mandatory fields.</span>
+      <?php } ?>
+
+      <div class="user-info-input-box">
+
+        <label for="first-name">Name</label>
+        <input form="of" type="text" name="firstname" id="firstname" value="<?php echo (empty($posted['firstname'])) ? '' : $posted['firstname']; ?>" required/>
+
+        <label for="Email">Email</label>
+        <input form="of"type="email" name="email" id="email" value="<?php echo (empty($posted['email'])) ? '' : $posted['email']; ?>" required/>
+
+        <label for="phone">Phone</label>
+        <input form="of" pattern="[0-9]{10}" type="tel" name="phone" value="<?php echo (empty($posted['phone'])) ? '' : $posted['phone']; ?>" required/>
+
+        <div style="text-align: center;">
+          Amount To be Paid: 
+        <p class="total-label">
+          ₹ <?php echo (empty($posted['amount'])) ? $total : $posted['amount'] ?>/-
+        </p>
+       
+
+        <?php if (!$hash) { ?>
+          <td colspan="4"><input form="of" type="submit" class="btn" value="Proceed to Pay" /></td>
+        <?php } ?>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <?php require '../php/checkout_b.php' ;?>
+
+
+</body>
+
+</html>

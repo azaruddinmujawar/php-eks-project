@@ -1,0 +1,12 @@
+.services{
+    background-color: #F4F5FF;
+}
+
+.services .cards{
+    background-color: #FAFBFF;
+}
+
+.services .cards button{
+    background-color: #FF577F;
+    color: white;
+}

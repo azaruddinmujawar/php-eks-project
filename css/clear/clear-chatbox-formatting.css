@@ -1,0 +1,43 @@
+
+
+.chatbox{
+background:none;
+border:none;
+}
+
+.title{
+background:none;
+border:none;
+}
+
+.content{
+background:none;
+border:none;
+}
+
+
+.chatbox .chat-form{
+background:none;
+border:none;
+}
+.chatbox .chat-form .form{
+background:none;
+border:none;
+}
+.chatbox .chat-form label{
+background:none;
+border:none;
+}
+.chatbox .chat-form input{
+background:none;
+border:none;
+}
+
+.chatbox .chat-form textarea{
+background:none;
+border:none;
+}
+.chat-btn{
+background:none;
+border:none;
+}

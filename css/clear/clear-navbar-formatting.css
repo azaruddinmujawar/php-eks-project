@@ -1,0 +1,46 @@
+
+.top-bar{
+background:none;
+border:none;
+}
+.nav-bar{
+background:none;
+border:none;
+}
+
+.nav-bar .logo{
+background:none;
+border:none;
+}  
+
+.logo img{
+background:none;
+border:none;
+}
+
+.nav-bar .nav-list{
+background:none;
+border:none;
+}
+
+.nav-bar .nav-list li {
+background:none;
+border:none;
+}
+
+.burger-btn{
+background:none;
+border:none;
+}
+
+@media only screen and (max-width: 600px) {
+background:none;
+border:none;
+} 
+    
+    .burger-btn{
+background:none;
+border:none;
+}
+    }
+  

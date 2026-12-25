@@ -1,0 +1,1 @@
+<?php require 'terms-and-condition.html' ;?>

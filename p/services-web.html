@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web-Services</title>
+    
+    <!-- stract -->
+    <link rel="stylesheet" href="../css/struct/srv-all-struct.css">
+    <!-- clear -->
+    <link rel="stylesheet" href="../css/clear/clear-srv-all-formatting.css">
+    <!-- formatting -->
+    <link rel="stylesheet" href="../css/formating/srv-all-formatting.css">
+    <link rel="stylesheet" href="../css/formating/srv-web-formatting.css">
+    <!-- color -->
+    <link rel="stylesheet" href="../css/color/srv-all-services-color.css">
+    <!-- js -->
+   
+    <script src="../js/cookies.js"></script>
+    <script src="../js/cart-icon.js" > </script>
+    <!-- animation -->
+    <link rel="stylesheet" href="../css/animate/all.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.min.js"></script>
+  
+  <script src="../js/insertNavbar.js"></script>
+</head>
+<body>
+    <!-- navbar placeholder -->
+    <section id="navbar" style="position: sticky; top: 0;z-index: 2;"> 
+    <?php require '../s/navbar.php' ?>
+    </section>
+    <script> window.onload = function(){
+      setTimeout(function(){
+      let navcol = document.getElementById('topbar');
+      navcol.style.backgroundColor = '#BDCBD4' ;
+     }, 300);
+
+ }
+ </script>
+    <!-- chatbox-->
+    <section id="chatbox">
+    <?php require '../s/chatbox.php' ?>
+    </section>
+    <!--start-->
+
+    <div class="top-slider">
+      <div class="right-box">
+        <div id="c" class="content a-fib">
+            <h1 class="apinex-text"><span class="apinex-text1">Best Web</span> <span class="apinex-text2"> Development</span>
+            <button class="btn">Get Started</button>
+          </div>
+        </div>
+        <div class="left-box"> 
+            <div class="img-div"><img src="../img/web-dev.jpg" alt="aap" width="100%"  ></div>
+        </div> 
+    </div>
+
+
+    <div class="plan-section">
+      <div class="plans">
+        <div id="web-fib" class="title">
+            <h1 id="web-text" >Choose Your Plan</h1>
+        </div> 
+     
+         
+         <div class="cards-container">
+             <div id="webc1" class="cards">
+                   <h1>Basic Package</h1>
+                   <div class="price-block"> 
+                    <span class="simbol">₹</span>    
+                    <span class="price">9710</span>
+                    <span class="sub-time">/year</span>
+                   </div>
+                   <p>For Professionals</p>
+                   <button class="btn" onclick="addToCart(this)" id="wb" >Add To Cart</button>
+                   <ul class="web-item">
+                    <li> Free Domain </li>
+                    <li> Free SSL Certificate </li>
+                    <li> Unlimited Hosting </li>
+                    <li> Unlimited Bandwidth </li>
+                    <li> Free C-panel </li>
+                    <li> Unlimited Emails </li>
+                    <li> Unlimited Database </li>
+                    <li> Unlimited Page Website </li>
+                    <li> Free 24x7 Support </li>
+                    <li> Social Media Integratrion </li>
+                    <li> Mobile Responsive Web Pages </li>
+                    <li> Auto Quotation </li>
+                    <li> Advance SEO </li>
+                    <li> Free Live Chat </li>
+                    <li>Free Analytics </li>
+                    <li> Mobile-Email Configuration </li>
+                    <li> Free Google Business Account </li>
+                    <li> Free Social Media Accounts </li>
+                    <li> Free Admin panel </li>
+                    <li>1 Website </li>
+                    <li> 1 Email Account </li>
+                    <li> 100 GB Bandwidth</li>
+                    <li> Managed WordPress  help_outline</li>
+                    <li> WordPress Acceleration  help_outline</li>
+                    <li> 30 Days Money Back Guarantee  help_outline</li>
+                    <li> 2 Databases</li>
+                    <li> GIT Access  help_outlin</li>
+                  </ul>
+             </div>
+             <div id="webc2" class="cards">
+                <h1>Standard Package</h1>
+                <div class="price-block"> 
+                  <span class="simbol">₹</span>    
+                  <span class="price">17590</span>
+                  <span class="sub-time">/year</span>
+                </div>
+                <p>For StartUp</p>
+                <button class="btn" onclick="addToCart(this)" id="ws">Add To Cart</button>
+                <ul class="web-item">
+                 <li> Free Domain </li>
+                 <li> Free SSL Certificate </li>
+                 <li> Unlimited Hosting </li>
+                 <li> Unlimited Bandwidth </li>
+                 <li> Free C-panel </li>
+                 <li> Unlimited Emails </li>
+                 <li> Unlimited Database </li>
+                 <li> Unlimited Page Website </li>
+                 <li> Free 24x7 Support </li>
+                 <li> Social Media Integratrion </li>
+                 <li> Mobile Responsive Web Pages </li>
+                 <li> Auto Quotation </li>
+                 <li> Advance SEO </li>
+                 <li> Free Live Chat </li>
+                 <li> Free Analytics </li>
+                 <li> Mobile-Email Configuration </li>
+                 <li> Free Google Business Account </li>
+                 <li> Free Social Media Accounts </li>
+                 <li> Free Admin panel </li>
+                 <li> 100 Websites</li>
+                 <li> 20 GB SSD Storage</li>
+                 <li> Unlimited Bandwidth  help_outline</li>
+                 <li> Managed WordPress  help_outline</li>
+                 <li> WordPress Acceleration  help_outline</li>
+                 <li> 30 Days Money Back Guarantee  help_outline</li>
+                 <li> Unlimited Databases</li>
+                 <li> SSH Access  help_outline</li>
+               </ul>
+          </div>
+             <div id="webc3" class="cards">
+                <h1>Premium Package</h1>
+                <div class="price-block"> 
+                  <span class="simbol">₹</span>    
+                  <span class="price">45590</span>
+                  <span class="sub-time">/year</span>
+                </div>
+          
+                <p>For businesses</p>
+                <button class="btn" onclick="addToCart(this)" id="wp" >Add To Cart</button>
+                <ul class="web-item">
+                 <li> Free Domain </li>
+                 <li> Free SSL Certificate </li>
+                 <li> Unlimited Hosting </li>
+                 <li> Unlimited Bandwidth </li>
+                 <li> Free C-panel </li>
+                 <li> Unlimited Emails </li>
+                 <li> Unlimited Database </li>
+                 <li> Unlimited Page Website </li>
+                 <li> Free 24x7 Support </li>
+                 <li> Social Media Integratrion </li>
+                 <li> Mobile Responsive Web Pages </li>
+                 <li> Auto Quotation </li>
+                 <li> Advance SEO </li>
+                 <li> Free Live Chat </li>
+                 <li> Free Analytics </li>
+                 <li> Mobile-Email Configuration </li>
+                 <li> Free Google Business Account </li>
+                 <li> Free Social Media Accounts </li>
+                 <li> Free Admin panel </li>
+                 <li> 100 Websites</li>
+                 <li> Unlimited Bandwidth  help_outline</li>
+                 <li> Managed WordPress  help_outline</li>
+                 <li> WordPress Acceleration  help_outline</li>
+                 <li> 30 Days Money Back Guarantee  help_outline</li>
+                 <li> SSH Access  help_outline</li>
+                 <li> Daily Backups (₹660 value)</li>
+                 <li> Free CDN (₹545 value)</li>
+               </ul>
+            </div>
+        
+        </div>
+      </div>
+    </div>
+
+    <!-- footer placeholder -->
+<section id="footer"  style=" background-color: #F4F5FF;"> 
+<?php require '../s/footer.php' ?>
+</section>
+
+</body>
+
+<script src="../animation/js/apinex-text-animation.js"></script>
+<script>
+     function whenScroll() {
+          console.count('scrollx:' + window.scrollY);
+          let webfib = document.getElementById('web-fib');
+          let webtext = document.getElementById('web-text');
+          let webc1 = document.getElementById('webc1');
+          let webc2 = document.getElementById('webc2');
+          let webc3 = document.getElementById('webc3');
+
+          if (window.scrollY > 300) {
+
+               webfib.classList.add('a-fib');
+               webtext.classList.add('tada');
+               webc1.classList.add('a-fib', 'a-d600ms');
+               webc2.classList.add('a-fib', 'a-d1200ms');
+               webc3.classList.add('a-fib', 'a-d1800ms');
+               
+               
+          } 
+
+     }
+
+     window.addEventListener('scroll', whenScroll);
+</script>
+</html>

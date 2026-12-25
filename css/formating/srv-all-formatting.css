@@ -1,0 +1,53 @@
+.top-slider h1{
+    font-size: 46px;
+  }
+  
+  .top-slider .right-box .content .btn,
+  .plan-section .plans .cards-container .cards .btn{
+    font-size: 16px;
+    border-radius: 30px;
+    color: white;
+    
+ } 
+
+ .plans.title h1{
+    font-size: 34px;
+  }
+ 
+  .cards{
+    transition: all .3s ease-out;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  }
+
+  .cards:hover{
+    transform : scale(1.05);
+  }
+  
+  .cards h1 {
+    font-size: 30px;
+  }
+  
+  .price-block .price{
+    font-size: 30px;
+    font-weight: bold;
+  }
+  
+  .price-block .simbol{
+    font-size: 30px;
+    font-weight: bold;
+  }
+  .price-block .sub-time{
+    font-weight: bold;
+  }
+  
+  .apinex-text {
+    font-weight: 900;
+    font-size: 3.5em;
+  }
+  
+  .apinex-text .letter {
+    display: inline-block;
+    line-height: 1em;
+  }
+  

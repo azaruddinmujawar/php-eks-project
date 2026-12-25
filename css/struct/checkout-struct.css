@@ -1,0 +1,48 @@
+@import "z-reset-defaults-to-ourDefaults.css";
+
+    .checkout {
+        min-height: 100vh;
+        max-width: 350px;
+        margin: auto;
+        padding-top:80px;
+        /**/
+        background:lightblue;
+    }
+
+    .checkout .title {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100px;
+        max-width: 1000px;
+        margin: auto;
+        /**/
+        background-color:deeppink;
+    }
+
+    .checkout .user-info.card {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        padding: 10px; 
+        height: 400px;
+
+        /**/
+        background-color: orange;
+    }
+
+    .user-info.card  .user-info-input-box{
+        display: flex;
+        flex-direction: column;
+        row-gap: 10px;
+     
+        border: 2px solid black;
+        padding: 30px;
+        margin: 10px;
+    }
+
+  
+input[type=submit] {
+    width: 100%;
+  }

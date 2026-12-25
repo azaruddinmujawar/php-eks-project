@@ -1,0 +1,44 @@
+.footer {
+    background: none;
+    border: none;
+}
+
+.footer .top {
+    background: none;
+    border: none;
+}
+
+.footer .top .cols {
+    background: none;
+    border: none;
+}
+
+.footer .top .cols .content {
+    background: none;
+    border: none;
+}
+
+.footer .col2 .links {
+    background: none;
+    border: none;
+}
+
+.footer .col4 .contact-details {
+    background: none;
+    border: none;
+}
+
+.footer .col4 .contact-details .location, .footer .col4 .contact-details .phone, .footer .col4 .contact-details .email {
+    background: none;
+    border: none;
+}
+
+.footer .bootom {
+    background: none;
+    border: none;
+}
+
+.footer .bootom .links-social {
+    background: none;
+    border: none;
+}

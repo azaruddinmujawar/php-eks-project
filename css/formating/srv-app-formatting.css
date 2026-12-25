@@ -1,0 +1,14 @@
+.top-slider{
+  background-color:#F7F7F7;
+}
+
+
+@media only screen and (max-width:950px ){
+
+
+  .apinex-text1, 
+  .apinex-text2{
+      display: block;
+  
+  }
+}

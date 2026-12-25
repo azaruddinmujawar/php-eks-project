@@ -1,0 +1,33 @@
+.privacy-policy .title{
+    transition: all .3s ease-out;
+    border-radius: 10px;
+    padding: 16px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: #F6D365;
+    color: white;
+    background-image: -webkit-linear-gradient(300deg, #013A6B 50%, #004E95 50%);
+  }
+
+  .privacy-policy .content{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px  rgba(0, 0, 0, 0.19);
+    background-color: white;
+    border-radius: 10px;
+    color: black;
+    
+  }
+
+  body{
+    background-color:#15E6BF;
+}
+
+.privacy-policy h1{
+ color: #fff;
+}
+
+h1,h2,h3{
+  color: 	#F1202B;
+}
+
+a:hover{
+  color: #F1202B;
+}

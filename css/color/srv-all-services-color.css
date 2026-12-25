@@ -1,0 +1,14 @@
+.top-slider .right-box .content .btn,
+  .plan-section .plans .cards-container .cards .btn{
+
+     background-color: #ff577f;
+  }
+
+.plan-section .plans .cards-container .cards{
+    background-color: white;
+}
+
+.plan-section {
+    /* background-color: #F4F5FF; */
+    background-color: #F8F8F8;
+}

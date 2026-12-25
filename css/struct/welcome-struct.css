@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.welcome {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  /*  */
+  background-color: pink;
+  border: 2px solid black;
+}
+
+.welcome .content, .welcome .img-div {
+  flex: 1;
+  min-width: 400px;
+  overflow: hidden;
+  /*  */
+  background-color: aqua;
+  border: 2px solid black;
+}
+
+.welcome .content .heading {
+  display: flex;
+  text-align: center;
+  flex-flow: column;
+  align-items: center;
+  font-size: 20px;
+  /*  */
+  background-color: azure;
+  border: 2px solid black;
+}
+
+.welcome .content .heading .title span {
+  font-size: 72px;
+  font-weight: 900;
+}
+
+.welcome .content .heading p {
+  font-size: 32px;
+  font-weight: 900;
+}
+
+.welcome .content .heading .btn {
+  padding: 10px;
+  margin: 10px;
+  width: 200px;
+  height: 60px;
+  background: linear-gradient(to right, #9b0e0e, #7a1010);
+  color: #fff;
+  font-size: 2rem;
+  text-transform: uppercase;
+  border-radius: 2rem;
+  border: 0.1rem solid #800505;
+  box-shadow: 1rem 2rem 3rem rgba(0, 0, 0, 0.5);
+  text-shadow: 0.6rem 0.3rem 0.2rem rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  position: relative;
+  overflow: hidden;
+  animation: fadeAnimation 1s 2s forwards;
+}
+
+.welcome .content .heading .btn::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, transparent, #fff, transparent);
+  position: absolute;
+  top: 0;
+  left: -100%;
+  transform: skewX(-30deg);
+  transition: left 0.5s;
+}
+
+.welcome .content .heading .btn:hover::before {
+  left: 100%;
+}
+
+@keyframes fadeAnimation {
+  0% {
+    opacity: 0;
+    visibility: hidden;
+  }
+  100% {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+.welcome .img-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+  width: 400px;
+  height: 500px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 30px;
+  margin: 16px;
+  /* box-shadow: 1rem 1rem 2rem #ddd, -1rem -1rem 2rem #eee; */
+  /* */
+  background-color: bisque;
+  /* border: 2px solid black; */
+}
+
+.welcome .img-div img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  font-size: 35rem;
+  color: #a79a2d;
+  transform: translate(-50%, -50%)scale(0);
+  text-shadow: 0.2rem 0.2rem 0.2rem #000;
+  transition: transform 30s infinite;
+}
+
+.img-div img.change {
+  transform: translate(-50%, -50%)scale(1);
+  transition: transform 0.3s 0.3s infinite;
+}
+
+.change {
+  transform: translate(-50%, -50%)scale(1);
+  transition: transform 0.3s 0.3s infinite;
+}

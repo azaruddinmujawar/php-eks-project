@@ -1,0 +1,31 @@
+
+input[type=submit] {
+    font-size: 16px;
+    border-radius: 10px;
+    padding: 5px; 
+    font-weight: bold; 
+  }
+
+.checkout .title h1{
+    font-size: 48px;
+}
+
+.card{
+border-radius: 10px;
+box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+
+.user-info.card  .user-info-input-box{
+
+border: 2px solid black;
+        padding: 30px;
+        margin: 10px;
+
+}
+
+.user-info.card  .user-info-input-box .total-label{
+  font-family: Arial;
+  font-weight: bold;
+  padding: 5px;
+}

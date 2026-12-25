@@ -1,0 +1,62 @@
+
+    .contact {
+background:none;
+border:none;
+}
+
+    .contact .title {
+background:none;
+border:none;
+}
+
+    .contact .contact-box {
+background:none;
+border:none;
+}
+    
+    .contact .contact-box .col-right,
+    .contact .contact-box .col-left  {
+background:none;
+border:none;
+}
+
+    .contact .contact-box .col-left {
+background:none;
+border:none;
+}
+
+    .contact-box .col-right form {
+background:none;
+border:none;
+}
+
+    .contact-box .col-right form input, textarea {
+background:none;
+border:none;
+}
+
+    .contact-box .col-right form label{
+background:none;
+border:none;
+}
+
+    .contact-box .col-right form .name {
+background:none;
+border:none;
+}
+
+    .contact-box .col-right form .name input,
+    .contact-box .col-right form input[type=submit] {
+background:none;
+border:none;
+}
+
+    .contact-box .col-left .contact-details {
+background:none;
+border:none;
+}
+
+    .contact-box .col-left .contact-details .Location , .phone, .email{
+background:none;
+border:none;
+}

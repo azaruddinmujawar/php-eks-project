@@ -1,0 +1,73 @@
+@import "z-reset-defaults-to-ourDefaults.css";
+html {
+    background: gray;
+}
+
+.services {
+    min-height: 100vh;
+    max-width: 1000px;
+    margin: auto;
+    padding-top: 50px;
+    /**/
+    justify-content: center;
+    background: lightblue;
+    border: 2px solid black;
+    overflow: hidden;
+}
+
+.services .title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    max-width: 1000px;
+    margin: auto;
+    /**/
+    background-color: red;
+    border: 2px solid black;
+}
+
+.title h1 {
+    /**/
+    background: pink;
+}
+
+.services .services-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* align-items: flex-start; */
+    padding: 20px;
+    row-gap: 20px;
+    column-gap: 20px;
+    /**/
+    background-color: orange;
+    border: 2px solid black;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: yellow;
+    width: 30%;
+    min-width: 300px;
+}
+
+.cards .inner-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 30px;
+    row-gap: 20px;
+}
+
+.cards .inner-col .icon {
+    height: 150px;
+}
+
+.cards .inner-col p {
+    text-align: center;
+}

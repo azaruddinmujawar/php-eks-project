@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>navbar</title>
+
+    <!-- css -->
+    <link rel="stylesheet" href="../css/struct/navbar-struct.css">
+    <link rel="stylesheet" href="../css/clear/clear-navbar-formatting.css">
+    <link rel="stylesheet" href="../css/formating/navbar-formatting.css">
+
+    <!-- color -->
+    <link rel="stylesheet" href="../css/color/navbar-color.css">
+
+    <!-- font -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <!-- animation -->
+    <link rel="stylesheet" href="../animation/css/all.css">
+
+    <!-- js -->
+    <script src="../js/cookies.js"></script>
+    <script src="../js/cart-icon.js"> </script>
+
+</head>
+
+<body>
+
+
+
+
+
+
+    <div id="topbar" class="top-bar">
+        <div class="nav-bar">
+            <div class="logo">
+                <a href="./index.php">
+                    <div class="img-div"><img src="../img/apine-logo.svg" alt="logo" width="100%"></div>
+                    <h2 class="bounceInLeft">APINEX</h2>
+                </a>
+            </div>
+            <div class="flex-space"></div>
+            <input type="checkbox" id="ch-bgr">
+            <ul class="nav-list">
+
+                <li><a href="./index.php">Home</a></li>
+                <li><a href="../p/n_about-us.html">About</a></li>
+                <li><a href="./index.php#services">Services</a></li>
+                <li><a href="../p/n_contact-us.html">Contact</a></li>
+                <li><a href="../blog">Blog</a></li>
+
+            </ul>
+
+
+            <div class="cart-button">
+                <a href="cart.php">
+                    <h5 id="cart-notify" style="text-align: center; "></h5>
+                    <div class="img-div"><img src="../img/cart.svg" alt="cart"></div>
+                </a>
+                <a id="cart-txt" href="cart.php">
+                    <h2>Cart</h2>
+                </a>
+            </div>
+
+
+            <img id="wrong-bgr" class="burger-btn" src="../img/wrong-white.svg" alt="wrong">
+            <div id="burger-bgr" class="burger-btn">
+                <svg viewBox="0 0 100 80">
+
+                    <rect width="100" height="20" fill="white"></rect>
+                    <rect y="30" width="100" height="20" fill="white"></rect>
+                    <rect y="60" width="100" height="20" fill="white"></rect>
+                </svg>
+            </div>
+            <label id="l" class="burger-btn" for="ch-bgr"></label>
+
+        </div>
+    </div>
+</body>
+
+<script>
+    const navbar = document.getElementById('topbar');
+    console.log("navbar");
+    console.log(navbar);
+    window.onscroll = () => {
+        if (window.scrollY > 120) {
+            navbar.classList.add('top-bar-onscroll');
+        } else {
+            navbar.classList.remove('top-bar-onscroll');
+        }
+    };
+</script>
+
+</html>

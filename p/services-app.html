@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App-Services</title>
+  
+    <!-- struct -->
+    <link rel="stylesheet" href="../css/struct/srv-all-struct.css">
+    <!-- clear -->
+    <link rel="stylesheet" href="../css/clear/clear-srv-all-formatting.css">
+    <!-- formatting -->
+    <link rel="stylesheet" href="../css/formating/srv-all-formatting.css">
+    <link rel="stylesheet" href="../css/formating/srv-app-formatting.css">
+    <!-- color -->
+    <link rel="stylesheet" href="../css/color/srv-all-services-color.css">
+    <!-- js -->
+    <script src="../js/cookies.js"></script>
+    <script src="../js/cart-icon.js" > </script>
+    <!-- animation -->
+    <link rel="stylesheet" href="../css/animate/all.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.min.js"></script>
+    
+  
+  <script src="../js/insertNavbar.js"></script>
+
+</head>
+
+<body>
+    <!-- navbar placeholder -->
+    <section id="navbar" style="position: sticky; top: 0;z-index: 2;"> 
+    <?php require '../s/navbar.php' ?>
+    </section>
+    <script> window.onload = function(){
+        setTimeout(function(){
+        let navcol = document.getElementById('topbar');
+        navcol.style.backgroundColor = '#E1474D' ;
+       }, 300);
+
+   }
+   </script>
+
+    <!-- chatbox-->
+    <section id="chatbox">
+    <?php require '../s/chatbox.php' ?>
+    </section>
+    
+    <!--start-->
+
+    <div class="top-slider">
+        <div class="right-box">
+            <div id="c" class="content a-fib">
+                <h1 class="apinex-text"><span class="apinex-text1">Best App</span> <span class="apinex-text2">Development</span>
+                <button class="btn">Get Started</button>
+            </div>
+        </div>
+        <div class="left-box">
+            <div class="img-div"><img src="../img/app-dev.jpg" alt="aap" width="100%"></div>
+        </div>
+    </div>
+
+
+    <div class="plan-section">
+        <div class="plans">
+            <div id="app-fib" class="title">
+                <h1 id="app-text">Choose Your Plan</h1>
+            </div>
+
+
+            <div class="cards-container">
+                <div id="appc1" class="cards">
+
+                    <h1>Basic Package</h1>
+                    <div class="price-block">
+                        <span class="simbol">₹</span>
+                        <span class="price">14999</span>
+                        <span class="sub-time">/year</span>
+                    </div>
+                    <p>For Professionals</p>
+                    <button class="btn" onclick="addToCart(this)" id="ab">Add To Cart</button>
+                    <ul class="web-item">
+                        <li>Android platform</li>
+                        <li>Intuitive UI/UX design</li>
+                        <li>Push notification</li>
+                        <li>Map integration</li>
+                        <li>Phone call integration</li>
+                        <li>Analytics</li>
+                        <li>Mobile App Designing</li>
+                        <li>Mobile App Prototyping</li>
+                    </ul>
+
+                </div>
+
+
+                <div id="appc2" class="cards">
+
+                    <h1>Standard Package</h1>
+                    <div class="price-block">
+                        <span class="simbol">₹</span>
+                        <span class="price">24999</span>
+                        <span class="sub-time">/year</span>
+                    </div>
+                    <p>For StartUp</p>
+                    <button class="btn" onclick="addToCart(this)" id="as">Add To Cart</button>
+                    <ul class="web-item">
+                        <li>iOS or Android platform</li>
+                        <li>Intuitive UI/UX design</li>
+                        <li>Push notification</li>
+                        <li>Map integration</li>
+                        <li>Phone call integration</li>
+                        <li>Analytics</li>
+                        <li>Mobile App Designing</li>
+                        <li>Add $500 for both apps!</li>
+                    </ul>
+
+                </div>
+
+
+
+
+                <div id="appc3" class="cards">
+
+                    <h1>Premium Package</h1>
+                    <div class="price-block">
+                        <span class="simbol">₹</span>
+                        <span class="price">49999</span>
+                        <span class="sub-time">/year</span>
+                    </div>
+                    <p>For businesses</p>
+                    <button class="btn" onclick="addToCart(this)" id="ap">Add To Cart</button>
+                    <ul class="web-item">
+                        <li>iOS or Android platform</li>
+                        <li>Intuitive UI/UX design</li>
+                        <li>Push notification</li>
+                        <li>Map integration</li>
+                        <li>Phone call integration</li>
+                        <li>Analytics</li>
+                        <li>SMS/phone call integration</li>
+                        <li>Backend server development</li>
+                        <li>API integration</li>
+                    </ul>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- footer placeholder -->
+    <section id="footer"  style=" background-color: #F4F5FF;"> 
+    <?php require '../s/footer.php' ?>
+    </section>
+
+</body>
+<!-- <script src="dbg/dbg.js"></script> -->
+
+
+<script src="../animation/js/apinex-text-animation.js"></script>
+<script>
+     function whenScroll() {
+          console.count('scrollx:' + window.scrollY);
+          let appfib = document.getElementById('app-fib');
+          let apptext = document.getElementById('app-text');
+          let appc1 = document.getElementById('appc1');
+          let appc2 = document.getElementById('appc2');
+          let appc3 = document.getElementById('appc3');
+
+          if (window.scrollY > 300) {
+
+               appfib.classList.add('a-fib');
+               apptext.classList.add('tada');
+               appc1.classList.add('a-fib', 'a-d600ms');
+               appc2.classList.add('a-fib', 'a-d1200ms');
+               appc3.classList.add('a-fib', 'a-d1800ms');
+               
+               
+          } 
+
+
+     }
+
+     window.addEventListener('scroll', whenScroll);
+</script>
+
+</html>

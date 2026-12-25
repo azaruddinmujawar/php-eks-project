@@ -1,0 +1,1 @@
+<?php require 'privacy-policy.html' ;?>

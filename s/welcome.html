@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <link rel="stylesheet" href="../css/struct/welcome-struct.css">
+</head>
+
+
+
+<body>
+
+    <div class="welcome">
+        <div class="content">
+            <div class="heading">
+                <h1 class="title">
+                    <span>Apinex</span><br>
+                    <span>Technology</span>
+                </h1>
+                <p>Serving Technology Better</p>
+                <button class="btn">Get Started</button>
+            </div>
+        </div>
+        <div class="img-div">
+            <img class="change" src="../img/welcome-img/img/banner1.jpg" alt="apinex_technologies_banner1">
+            <img class=" " src="../img/welcome-img/img/banner2.jpg" alt="apinex_technologies_banner2">
+            <img class=" " src="../img/welcome-img/img/banner3.jpg" alt="apinex_technologies_banner3">
+            <img class=" " src="../img/welcome-img/img/banner4.jpg" alt="apinex_technologies_banner4">
+            <img class=" " src="../img/welcome-img/img/banner5.jpg" alt="apinex_technologies_banner5">
+            <img class=" " src="../img/welcome-img/img/banner6.jpg" alt="apinex_technologies_banner6">
+            <img class=" " src="../img/welcome-img/img/banner7.jpg" alt="apinex_technologies_banner7">
+        </div>
+
+    </div>
+    <script>
+
+        const icons = document.querySelectorAll('.img-div img')
+        let i = 1
+        setInterval(() => {
+            i++
+            const icon = document.querySelector('.img-div .change')
+            icon.classList.remove('change')
+            if (i > icons.length) {
+                icons[0].classList.add('change')
+                i = 1
+            } else {
+                icon.nextElementSibling.classList.add('change')
+            }
+        }, 3000);
+    </script>
+    <script src="../js/welcome.js"></script>
+</body>
+
+</html>

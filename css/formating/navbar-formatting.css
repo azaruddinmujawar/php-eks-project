@@ -1,0 +1,35 @@
+.nav-bar .nav-list li {
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+}
+
+.top-bar .nav-bar .logo {
+    /* border: 3px solid black; */
+    /* border-radius: 50%; */
+}
+
+.nav-bar .nav-list li a {
+    position: relative;
+    color: white;
+    padding: 5px;
+    text-transform: uppercase;
+}
+
+.nav-bar .nav-list li a:before {
+    position: absolute;
+    content: '';
+    left: 0;
+    bottom: 0;
+    height: 3px;
+    width: 100%;
+    background: white;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform .3s linear;
+}
+
+.nav-bar .nav-list li a:hover:before {
+    transform: scaleX(1);
+    transform-origin: left;
+}

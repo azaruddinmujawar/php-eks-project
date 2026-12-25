@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dm-Services</title>
+
+    <!-- struct -->
+    <link rel="stylesheet" href="../css/struct/srv-all-struct.css">
+    <!-- clear -->
+    <link rel="stylesheet" href="../css/clear/clear-srv-all-formatting.css">
+    <!-- formatting -->
+    <link rel="stylesheet" href="../css/formating/srv-all-formatting.css">
+    <link rel="stylesheet" href="../css/formating/srv-dm-formating.css">
+    <!-- color -->
+    <link rel="stylesheet" href="../css/color/srv-all-services-color.css">
+    <!-- js -->
+
+    <script src="../js/cookies.js"></script>
+    <script src="../js/cart-icon.js"> </script>
+    <!-- animation -->
+    <link rel="stylesheet" href="../css/animate/all.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.min.js"></script>
+
+
+
+  
+  <script src="../js/insertNavbar.js"></script>
+</head>
+
+<body>
+    <!-- navbar placeholder -->
+    <section id="navbar" style="position: sticky; top: 0; z-index: 2;">
+        <?php require '../s/navbar.php' ?>
+    </section>
+    <script> window.onload = function(){
+         setTimeout(function(){
+         let navcol = document.getElementById('topbar');
+         navcol.style.backgroundColor = '#FF7BAC' ;
+        }, 300);
+
+    }
+    </script>
+    <!-- chatbox-->
+    <section id="chatbox">
+        <?php require '../s/chatbox.php' ?>
+    </section>
+    <!--start-->
+
+    <div class="top-slider">
+        <div class="right-box">
+            <div id="c" class="content a-fib">
+                <h1 class="apinex-text"><span class="apinex-text1">Social Media</span> <span class="apinex-text2">Management</span>
+                <button class="btn">Get Started</button>
+            </div>
+        </div>
+        <div class="left-box">
+            <div class="img-div"><img src="../img/social-dev.jpg" alt="aap" width="100%"></div>
+        </div>
+    </div>
+
+
+    <div class="plan-section">
+
+        <div class="plans">
+            <div id="smm-fib" class="title">
+                <h1 id="smm-text">Choose Your Plan</h1>
+            </div>
+
+            <div class="cards-container">
+                <div id="smmc1" class="cards">
+
+                    <h1>Basic Package</h1>
+                    <div class="price-block">
+                        <span class="simbol">₹</span>
+                        <span class="price">10599</span>
+                        <span class="sub-time">/year</span>
+                    </div>
+                    <p>Any 2 Platforms</p>
+                    <button class="btn" onclick="addToCart(this)" id="sb">Add To Cart</button>
+
+                </div>
+                <div id="smmc2" class="cards">
+
+                    <h1>Standard Package</h1>
+                    <div class="price-block">
+                        <span class="simbol">₹</span>
+                        <span class="price">17599</span>
+                        <span class="sub-time">/year</span>
+                    </div>
+                    <p>Any 3 Platforms</p>
+                    <button class="btn" onclick="addToCart(this)" id="ss">Add To Cart</button>
+
+                </div>
+                <div id="smmc3" class="cards">
+
+                    <h1>Premium Package</h1>
+                    <div class="price-block">
+                        <span class="simbol">₹</span>
+                        <span class="price">30599</span>
+                        <span class="sub-time">/year</span>
+                    </div>
+                    <p>Any 5 Platforms</p>
+                    <button class="btn" onclick="addToCart(this)" id="sp">Add To Cart</button>
+                </div>
+
+            </div>
+        </div>
+
+
+        <div class="plans">
+
+            <div id="fsmm-fib" class="title">
+                <h2 id="fsmm-text">FACEBOOK</h2>
+            </div>
+
+            <div class="cards-container">
+                <div id="fsmmc1" class="cards">
+                    <ul class="web-item">
+                        <li>Profile Optimization</li>
+                        <li>10 Content Duplicacy Check</li>
+                        <li>10 Post Sharing In Groups</li>
+                        <li>10 FB Timeline Status Posting</li>
+                        <li>1 Cover Image Creative And Upload</li>
+                        <li>1 Group Join</li>
+                        <li> Targeted Page Likes</li>
+                        <li>1 Video Sharing (Provided By Client)</li>
+                        <li>Facebook Insight Monitoring Through Google Analytics</li>
+                    </ul>
+                </div>
+                <div id="fsmmc2" class="cards">
+                    <ul class="web-item">
+                        <li>Profile Optimization</li>
+                        <li>20 Content Duplicacy Check</li>
+                        <li>20 Post Sharing In Groups</li>
+                        <li>20 FB Timeline Status Posting</li>
+                        <li>2 Cover Image Creative And Upload</li>
+                        <li>3 Group Join</li>
+                        <li>Targeted Page Likes</li>
+                        <li>3 Video Sharing (Provided By Client)</li>
+                        <li>Facebook Insight Monitoring Through Google Analytics</li>
+                    </ul>
+                </div>
+                <div id="fsmmc3" class="cards">
+                    <ul class="web-item">
+                        <li>Profile Optimization</li>
+                        <li>30 Content Duplicacy Check</li>
+                        <li>30 Post Sharing In Groups</li>
+                        <li>30 FB Timeline Status Posting</li>
+                        <li>3 Cover Image Creative And Upload</li>
+                        <li>5 Group Join</li>
+                        <li>Targeted Page Likes</li>
+                        <li>5 Video Sharing (Provided By Client)</li>
+                        <li>Facebook Insight Monitoring Through Google Analytics</li>
+                    </ul>
+                </div>
+            </div>
+            <!--cards-container-->
+        </div>
+        <!--plan-->
+
+
+        <div class="plans">
+
+            <div id="tsmm-fib" class="title">
+                <h2 id="tsmm-text" >TWITTER</h2>
+            </div>
+
+            <div class="cards-container">
+                <div id="tsmmc1" class="cards">
+                    <ul class="web-item">
+                        <li>Profile Optimization</li>
+                        <li>10 Tweets Posting</li>
+                        <li>Targeted Twitter Followers</li>
+                        <li>Increase</li>
+                        <li>X Retweets</li>
+                        <li>1 Cover Photo Creative And Upload</li>
+                        <li>X #Hashtag Trend Research</li>
+                        <li>X Twitter Analytics Monitoring</li>
+                    </ul>
+                </div>
+                <div id="tsmmc2" class="cards">
+                    <ul class="web-item">
+                        <li>Profile Optimization</li>
+                        <li>20 Tweets Posting</li>
+                        <li>Targeted Twitter Followers</li>
+                        <li>Increase</li>
+                        <li>Retweets</li>
+                        <li>2 Cover Photo Creative And Upload</li>
+                        <li>#Hashtag Trend Research</li>
+                        <li>Twitter Analytics Monitoring</li>
+                    </ul>
+                </div>
+                <div id="tsmmc3" class="cards">
+                    <ul class="web-item">
+                        <li>Profile Optimization</li>
+                        <li>30 Tweets Posting</li>
+                        <li>Targeted Twitter Followers</li>
+                        <li>Increase</li>
+                        <li>Retweets</li>
+                        <li>3 Cover Photo Creative And Upload</li>
+                        <li>#Hashtag Trend Research</li>
+                        <li>Twitter Analytics Monitoring</li>
+                    </ul>
+                </div>
+            </div>
+            <!--cards-container-->
+        </div>
+        <!--plan-->
+
+        <div class="plans">
+
+            <div id="ismm-fib" class="title">
+                <h2 id="ismm-text" >INSTAGRAM</h2>
+            </div>
+
+            <div class="cards-container">
+                <div id="ismmc1" class="cards">
+                    <ul class="web-item">
+                        <li>Profile Optimization</li>
+                        <li>10 Instagram Image Sharing</li>
+                        <li>X Targeted Instagram Followers</li>
+                        <li>Comments & Likes Management</li>
+                        <li>[Engagement Strategy]</li>
+                        <li>Instagram Analytics Monitoring</li>
+                    </ul>
+                </div>
+                <div id="ismmc2" class="cards">
+                    <ul class="web-item">
+                        <li>Profile Optimization</li>
+                        <li>20 Instagram Image Sharing</li>
+                        <li>Targeted Instagram Followers</li>
+                        <li>Comments & Likes Management</li>
+                        <li>[Engagement Strategy]</li>
+                        <li>Instagram Analytics Monitoring</li>
+                    </ul>
+                </div>
+                <div id="ismmc3" class="cards">
+                    <ul class="web-item">
+                        <li>Profile Optimization</li>
+                        <li>30 Instagram Image Sharing</li>
+                        <li>Targeted Instagram Followers</li>
+                        <li>Comments & Likes Management</li>
+                        <li>[Engagement Strategy]</li>
+                        <li>Instagram Analytics Monitoring</li>
+                    </ul>
+                </div>
+            </div>
+            <!--cards-container-->
+        </div>
+        <!--plan-->
+
+
+        <div class="plans">
+
+            <div id="lsmm-fib" class="title">
+                <h2 id="lsmm-text">LINKEDIN</h2>
+            </div>
+
+            <div class="cards-container">
+                <div id="lsmmc1" class="cards">
+                    <ul class="web-item">
+                        <li>Profile Optimization</li>
+                        <li>8 Linkedln Post Sharing</li>
+                        <li>Targeted Linkedin Connection</li>
+                        <li>X Company Page Creation</li>
+                        <li>Company Page Follower Increase</li>
+                        <li>X Relevant Group Joining</li>
+                    </ul>
+                </div>
+                <div id="lsmmc2" class="cards">
+                    <ul class="web-item">
+                        <li>Profile Optimization</li>
+                        <li>15 Linkedln Post Sharing</li>
+                        <li>Targeted Linkedin Connection</li>
+                        <li>1 Company Page Creation</li>
+                        <li>Company Page Follower Increase</li>
+                        <li>Relevant Group Joining</li>
+                    </ul>
+                </div>
+                <div id="lsmmc3" class="cards">
+                    <ul class="web-item">
+                        <li>Profile Optimization</li>
+                        <li>20 Linkedln Post Sharing</li>
+                        <li>Targeted Linkedin Connection</li>
+                        <li>1 Company Page Creation</li>
+                        <li>Company Page Follower Increase</li>
+                        <li>Relevant Group Joining</li>
+                    </ul>
+                </div>
+            </div>
+            <!--cards-container-->
+        </div>
+        <!--plan-->
+
+
+        <div class="plans">
+
+            <div id="ysmm-fib"class="title">
+                <h2 id="ysmm-text" >YOUTUBE VIDEO PROMOTION</h2>
+            </div>
+
+            <div class="cards-container">
+                <div id="ysmmc1" class="cards">
+                    <ul class="web-item">
+                        <li>Account CreationiManagement</li>
+                        <li>You Tube Background Design</li>
+                        <li>Video Creation & Optimization</li>
+                        <li>2 Video Submission</li>
+                        <li>20 Video Views</li>
+                        <li>5 Youtube Video Likes</li>
+                        <li>5 Subscribers</li>
+                    </ul>
+                </div>
+                <div id="ysmmc2" class="cards">
+                    <ul class="web-item">
+                        <li>Account CreationiManagement</li>
+                        <li>You Tube Background Design</li>
+                        <li>Video Creation & Optimization</li>
+                        <li>4 Video Submission</li>
+                        <li>40 Video Views</li>
+                        <li>10 Youtube Video Likes</li>
+                        <li>10 Subscribers</li>
+                    </ul>
+                </div>
+                <div id="ysmmc3" class="cards">
+                    <ul class="web-item">
+                        <li>Account CreationiManagement</li>
+                        <li>You Tube Background Design</li>
+                        <li>Video Creation & Optimization</li>
+                        <li>6 Video Submission</li>
+                        <li>80 Video Views</li>
+                        <li>15 Youtube Video Likes</li>
+                        <li>20 Subscribers</li>
+                    </ul>
+                </div>
+            </div>
+            <!--cards-container-->
+        </div>
+        <!--plan-->
+
+
+    </div>
+
+    <!-- footer placeholder -->
+    <section id="footer" style=" background-color: #F4F5FF;">
+
+        <?php require '../s/footer.php' ?>
+    </section>
+
+
+</body>
+
+<script src="../animation/js/apinex-text-animation.js"></script>
+<script>
+    function whenScroll() {
+
+        console.count('scrollx:' + window.scrollY);
+        let smmfib = document.getElementById('smm-fib');
+        let smmtext = document.getElementById('smm-text');
+        let smmc1 = document.getElementById('smmc1');
+        let smmc2 = document.getElementById('smmc2');
+        let smmc3 = document.getElementById('smmc3');
+
+        if (window.scrollY > 300) {
+            console.count('inside ifffffffffffffffff');
+            smmfib.classList.add('a-fib');
+            smmtext.classList.add('tada');
+            smmc1.classList.add('a-fib', 'a-d600ms');
+            smmc2.classList.add('a-fib', 'a-d1200ms');
+            smmc3.classList.add('a-fib', 'a-d1800ms');
+
+
+        }
+
+    //     /***************************FACEBOOK***************************************/
+    
+        let fsmmfib = document.getElementById('fsmm-fib');
+        let fsmmtext = document.getElementById('fsmm-text');
+        let fsmmc1 = document.getElementById('fsmmc1');
+        let fsmmc2 = document.getElementById('fsmmc2');
+        let fsmmc3 = document.getElementById('fsmmc3');
+
+
+        if (window.scrollY > 650) {
+
+            fsmmfib.classList.add('a-fib');
+            fsmmtext.classList.add('tada');
+            fsmmc1.classList.add('a-fib', 'a-d600ms');
+            fsmmc2.classList.add('a-fib', 'a-d1200ms');
+            fsmmc3.classList.add('a-fib', 'a-d1800ms');
+
+
+        } 
+
+    //  /***************************TWITTER***************************************/
+    
+        let tsmmfib = document.getElementById('tsmm-fib');
+        let tsmmtext = document.getElementById('tsmm-text');
+        let tsmmc1 = document.getElementById('tsmmc1');
+        let tsmmc2 = document.getElementById('tsmmc2');
+        let tsmmc3 = document.getElementById('tsmmc3');
+
+
+        if (window.scrollY > 1200) {
+
+            tsmmfib.classList.add('a-fib');
+            tsmmtext.classList.add('tada');
+            tsmmc1.classList.add('a-fib', 'a-d600ms');
+            tsmmc2.classList.add('a-fib', 'a-d1200ms');
+            tsmmc3.classList.add('a-fib', 'a-d1800ms');
+
+
+        } 
+
+    
+    //  /***************************INSTAGRAM**************************************/
+    
+        let ismmfib = document.getElementById('ismm-fib');
+        let ismmtext = document.getElementById('ismm-text');
+        let ismmc1 = document.getElementById('ismmc1');
+        let ismmc2 = document.getElementById('ismmc2');
+        let ismmc3 = document.getElementById('ismmc3');
+
+
+        if (window.scrollY > 1600) {
+
+            ismmfib.classList.add('a-fib');
+            ismmtext.classList.add('tada');
+            ismmc1.classList.add('a-fib', 'a-d600ms');
+            ismmc2.classList.add('a-fib', 'a-d1200ms');
+            ismmc3.classList.add('a-fib', 'a-d1800ms');
+
+
+        } 
+    //  /***************************LINKEDIN***************************************/
+    
+        let lsmmfib = document.getElementById('lsmm-fib');
+        let lsmmtext = document.getElementById('lsmm-text');
+        let lsmmc1 = document.getElementById('lsmmc1');
+        let lsmmc2 = document.getElementById('lsmmc2');
+        let lsmmc3 = document.getElementById('lsmmc3');
+
+
+        if (window.scrollY > 2200) {
+
+            lsmmfib.classList.add('a-fib');
+            lsmmtext.classList.add('tada');
+            lsmmc1.classList.add('a-fib', 'a-d600ms');
+            lsmmc2.classList.add('a-fib', 'a-d1200ms');
+            lsmmc3.classList.add('a-fib', 'a-d1800ms');
+
+
+        } 
+    //  /***************************YOUTUBE VIDEO PROMOTION***************************************/
+    
+        let ysmmfib = document.getElementById('ysmm-fib');
+        let ysmmtext = document.getElementById('ysmm-text');
+        let ysmmc1 = document.getElementById('ysmmc1');
+        let ysmmc2 = document.getElementById('ysmmc2');
+        let ysmmc3 = document.getElementById('ysmmc3');
+
+
+        if (window.scrollY > 2700) {
+
+            ysmmfib.classList.add('a-fib');
+            ysmmtext.classList.add('tada');
+            ysmmc1.classList.add('a-fib', 'a-d600ms');
+            ysmmc2.classList.add('a-fib', 'a-d1200ms');
+            ysmmc3.classList.add('a-fib', 'a-d1800ms');
+
+
+        } 
+}
+
+    window.addEventListener('scroll', whenScroll);
+</script>
+
+</html>

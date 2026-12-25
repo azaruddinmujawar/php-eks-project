@@ -1,0 +1,24 @@
+.btn{
+    
+    padding: 10px;
+    margin: 8px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    
+}
+
+h1{
+    font-size: 48px;
+}
+
+
+    .apinex-text {
+        font-weight: 900;
+        /* font-size: 3.5em; */
+    }
+
+    .apinex-text .letter {
+        display: inline-block;
+        line-height: 1em;
+    }

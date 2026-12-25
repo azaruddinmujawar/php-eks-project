@@ -1,0 +1,26 @@
+
+input[type=submit] {
+    font-size: 16px;
+    border-radius: 10px;
+    padding: 5px; 
+    font-weight: bold; 
+  }
+
+
+.contact-box .col-right form input, 
+.contact-box .col-right form .name input,
+textarea,
+.contact-box .col-right form input[type=submit] {
+      border: 2px solid black;
+      border-radius: 10px;
+  }
+
+.title h1{
+    font-size: 60px;
+}
+
+.contact-box .col-right {
+border-radius: 10px;
+box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+

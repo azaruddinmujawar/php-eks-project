@@ -1,0 +1,45 @@
+@import "z-reset-defaults-to-ourDefaults.css";
+
+.terms-and-conditon{
+    min-height: 100vh;
+    margin: auto;
+    padding-top:50px;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.terms-and-conditon .title{
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    height: 200px;
+    padding: 24px;
+    margin: 24px;
+}
+ 
+
+.terms-and-conditon .title h1{
+    font-size: 56px;
+}
+
+
+.terms-and-conditon .content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 1000px;
+    margin: auto;
+    padding: 16px;
+    row-gap: 16px;
+}
+
+
+h1, h2{
+    text-align: center;
+
+ }
+
+
+ .terms-and-conditon .content p{
+     line-height: 1.6;
+ }

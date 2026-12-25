@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact_us</title>
+    <!-- sytle -->
+    <link rel="stylesheet" href="../css/struct/n_contact-us-struct.css">
+</head>
+
+<body>
+
+    <section id="navbar" style="position: sticky; top: 0;z-index: 2;">
+        <?php require '../s/navbar.php' ?>
+    </section>
+
+
+    <section class="contact-us">
+
+        <div class="contact-bg">
+            <img class="img-div" src="../img/contact-us-img/n_contact-us.jpg" alt="contact" width="100%" height="600">
+        </div>
+
+    </section>
+
+
+    <section class="contact" id="Contact">
+        <div class="call-btn">
+            <a href="tel:+9970322514">
+                <button class="btn">Call Now </button>
+            </a>
+        </div>
+        <div class="contact-content">
+            <div class="callback">
+                <h1>Request A Callback</h1>
+            </div>
+            <img src="../img/contact-us-img/form-img.png" alt="form-img" class="contact-img">
+            <form action="" class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="your Email" required>
+                <input type="number" placeholder="Your Phone.No" required>
+                <textarea name="" id="" cols="30" rows="3" placeholder="Your Message"></textarea>
+                <input type="submit" value="Submit">
+            </form>
+
+        </div>
+
+    </section>
+
+    <section class="location ">
+        <h1 class="title">Destination</h1>
+        <img src="../img/contact-us-img/apine_location.jpg" alt="Addres" class="destination" data-tilt>
+    </section>
+
+    <section id="footer" style=" background-color: #F4F5FF;">
+        <?php require '../s/footer.php' ?>
+    </section>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.js"
+        integrity="sha256-QWo7LDvxbWT2tbbQ97B53yJnYU3WhH/C8ycbRAkjPDc=" crossorigin="anonymous"></script>
+    <script src="../js/n-about-us-tilt.js"></script>
+</body>
+
+</html>

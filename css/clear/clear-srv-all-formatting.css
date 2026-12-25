@@ -1,0 +1,69 @@
+
+.top-slider{
+background:none;
+border:none;
+}
+
+.top-slider .right-box,
+.top-slider .left-box {
+background:none;
+border:none;
+}
+
+ .top-slider .right-box .content{
+background:none;
+border:none;
+}
+
+.top-slider .right-box .content .btn{
+background:none;
+border:none;
+}
+
+.top-slider .left-box .img-div{
+background:none;
+border:none;
+}
+
+.plan-section{
+background:none;
+border:none;
+}
+
+.plan-section .plans{
+background:none;
+border:none;
+}
+
+
+.plan-section .plans .title {
+background:none;
+border:none;
+}
+
+.plan-section .plans .cards-container{
+background:none;
+border:none;
+}
+
+
+.plan-section .plans .cards-container .cards{
+background:none;
+border:none;
+}
+
+.plan-section .plans .cards-container .cards .btn{
+background:none;
+border:none;
+}
+
+.plan-section .plans .cards-container .cards ul{
+background:none;
+border:none;
+}
+
+.plan-section .plans .cards-container .cards ul li{
+background:none;
+border:none;
+}
+

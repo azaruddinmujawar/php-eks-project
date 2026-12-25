@@ -1,0 +1,27 @@
+@import "z-reset-defaults-to-ourDefaults.css" ;
+
+html{
+    /**/
+    background:gray;
+    border: 2px solid black;
+}
+
+body{
+    
+    /**/
+    background:white;
+    border: 5px solid black;
+}
+
+#navbar{
+    height  :   fit-content;
+    /**/
+    border  :   5px solid black;
+}
+
+section{
+    height  :   fit-content;
+    /**/
+    border  :   5px solid black;
+}
+
