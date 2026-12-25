@@ -104,14 +104,23 @@ stage('Push to Docker Hub') {
             }
         }
 
-        stage('Verify Pods') {
-            steps {
-                bat '''
-                    kubectl get pods -n %NAMESPACE%
-                    kubectl get svc -n %NAMESPACE%
-                '''
-            }
+stage('Verify Pods') {
+    steps {
+        withCredentials([
+            usernamePassword(
+                credentialsId: 'aws-creds',
+                usernameVariable: 'AWS_ACCESS_KEY_ID',
+                passwordVariable: 'AWS_SECRET_ACCESS_KEY'
+            )
+        ]) {
+            bat '''
+                set AWS_DEFAULT_REGION=%AWS_REGION%
+                kubectl get pods -n %NAMESPACE%
+                kubectl get svc -n %NAMESPACE%
+            '''
         }
+    }
+}
     }
 
     post {
