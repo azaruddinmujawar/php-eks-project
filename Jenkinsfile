@@ -30,28 +30,34 @@ pipeline {
             }
         }
 
-        stage('Push to Docker Hub') {
-            steps {
-                withCredentials([
-                    usernamePassword(
-                        credentialsId: 'dockerhub-creds',
-                        usernameVariable: 'DH_USER',
-                        passwordVariable: 'DH_TOKEN'
-                    )
-                ]) {
-                    bat '''
-                        @echo off
-                        echo %DH_TOKEN% | docker login -u %DH_USER% --password-stdin
+       
+stage('Push to Docker Hub') {
+    steps {
+        withCredentials([
+            usernamePassword(
+                credentialsId: 'dockerhub-creds',
+                usernameVariable: 'DH_USER',
+                passwordVariable: 'DH_TOKEN'
+            )
+        ]) {
+            bat '''
+                @echo off
 
-                        docker tag %IMAGE_NAME%:%IMAGE_TAG% %DH_USER%/%IMAGE_NAME%:%IMAGE_TAG%
+                powershell -NoProfile -NonInteractive -Command "$env:DH_TOKEN | docker login -u $env:DH_USER --password-stdin"
+                if errorlevel 1 exit /b 1
 
-                        docker push %DH_USER%/%IMAGE_NAME%:%IMAGE_TAG%
+                docker tag %IMAGE_NAME%:%IMAGE_TAG% %DH_USER%/%IMAGE_NAME%:%IMAGE_TAG%
+                if errorlevel 1 exit /b 1
 
-                        docker logout
-                    '''
-                }
-            }
+                docker push %DH_USER%/%IMAGE_NAME%:%IMAGE_TAG%
+                if errorlevel 1 exit /b 1
+
+                docker logout
+            '''
         }
+    }
+}
+
 
         stage('Connect to EKS') {
             steps {
