@@ -69,12 +69,11 @@ stage('Push to Docker Hub') {
                     )
                 ]) {
                     bat '''
-                        set AWS_DEFAULT_REGION=%AWS_REGION%
-
-                        aws eks update-kubeconfig --region %AWS_REGION% --name %EKS_CLUSTER%
-
-                        kubectl get nodes
-                    '''
+                         set AWS_DEFAULT_REGION=%AWS_REGION%
+                         aws sts get-caller-identity
+                         aws eks update-kubeconfig --region %AWS_REGION% --name %EKS_CLUSTER%
+                         kubectl get nodes
+                      '''
                 }
             }
         }
